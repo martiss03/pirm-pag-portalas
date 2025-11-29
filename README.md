@@ -21,19 +21,7 @@ Atsijungti nuo svetainės.
 - phpMyAdmin (DB importavimui)
 
 ## Failų importavimas ##
-Parsisiųskite šiuos failus į savo kompiuterį:
-- apklausos.php
-- data.php
-- home.php
-- index.php
-- logout.php
-- pirm_pag_portalas.sql
-- reg_action.php
-- register.php
-- registruotis_vizitui.php
-- vizitas_api.php
-
-  Nukopijuokite šiuos failus į reikiamą direktoriją, pvz: Windows: C:\xampp\htdocs\
+Parsisiųskite šiuos failus į savo kompiuterį ir įkelkite į reikiamą direktoriją, pvz: Windows: C:\xampp\htdocs\
 
 ## Duomenų bazės sukūrimas ##
 - Naršyklėje atidarykite: http://localhost/phpmyadmin;
@@ -52,7 +40,3 @@ $DB_PASS = '';
 eilutėje $DB_HOST = ''; tarp esančių kabučių įrašome 127.0.0.1;
 eilutėje $DB_NAME = ''; tarp esančių kabučių rašome pirm_pag_portalas;
 eilutėse $DB_USER = ''; ir $DB_PASS = ''; įrašome savo prisijungimus prie phpmyadmin.
-
-## PASTABOS ##
-Šis projektas gali veikti bet kuriame vietiniame (local) serveryje, kuriame yra PHP ir MySQL.
-Projekto failai gali būti redaguojami per VS Code arba bet kurį kitą PHP editorių.
